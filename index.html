@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>💻 Programmer's Playground</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="theme-toggle" id="themeToggle">🌙</button>
+
+  <header>
+    <h1>💻 Programmer's Playground</h1>
+    <p>Learn • Play • Code — A beginner-friendly coding sandbox!</p>
+  </header>
+
+  <nav>
+    <button onclick="scrollToSection('about')">About</button>
+    <button onclick="scrollToSection('resources')">Resources</button>
+    <button onclick="scrollToSection('examples')">Examples</button>
+    <button onclick="scrollToSection('playground')">Playground</button>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>🧠 About This Playground</h2>
+      <p>Welcome to your one-stop place for learning HTML, CSS, and JavaScript! This site helps you practice web coding, view results instantly, and download starter projects to build on your own.</p>
+    </section>
+
+    <section id="resources">
+      <h2>📚 Resources & Docs</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">HTML Docs - MDN</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">CSS Docs - MDN</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript Docs - MDN</a></li>
+        <li><a href="https://www.w3schools.com" target="_blank">W3Schools Tutorials</a></li>
+      </ul>
+      <button class="download-btn" onclick="downloadStarter()">⬇️ Download Starter Project</button>
+    </section>
+
+    <section id="examples">
+      <h2>💡 JavaScript Examples</h2>
+      <p>Try clicking these buttons to see simple JavaScript in action:</p>
+      <button onclick="alert('Hello World! 👋')">👋 Say Hello</button>
+      <button onclick="document.body.style.backgroundColor='#1e293b'">🌌 Change BG</button>
+      <button onclick="document.querySelector('h1').textContent='🚀 You’re Learning Fast!'">🚀 Change Title</button>
+    </section>
+
+    <section id="playground">
+      <h2>🎮 Code Playground</h2>
+      <p>Type HTML, CSS, or JS and see it live!</p>
+      <textarea id="codeEditor" placeholder="Write your HTML/CSS/JS code here..."></textarea>
+      <button onclick="runCode()">▶️ Run Code</button>
+      <iframe id="output"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by MoonPrincessInk | © 2025 | Built with HTML + CSS + JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
